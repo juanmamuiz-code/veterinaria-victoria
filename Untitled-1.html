@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veterinaria Victoria | Cuidado Profesional</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root { 
+            --red: #e63946; 
+            --blue: #1d3557; 
+            --gray: #f8f9fa; 
+            --white: #ffffff;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        body { background: var(--gray); color: #333; line-height: 1.6; }
+
+        /* HERO SECTION */
+        .hero { 
+            height: 70vh; 
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1576201836106-ca17464234ad?q=80&w=1600'); 
+            background-size: cover; 
+            background-position: center; 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            text-align: center; 
+            color: var(--white); 
+            padding: 20px; 
+        }
+        .hero h1 { font-size: 3.5rem; font-weight: 900; text-transform: uppercase; margin-bottom: 10px; }
+        .hero p { font-size: 1.1rem; text-transform: uppercase; letter-spacing: 2px; }
+
+        /* SERVICIOS VERTICALES */
+        .section-title { text-align: center; padding: 60px 20px 20px; text-transform: uppercase; font-weight: 900; font-size: 2.2rem; }
+        .services-list { max-width: 900px; margin: 0 auto; padding: 20px; }
+        .service-item { 
+            background: var(--white); 
+            margin-bottom: 20px; 
+            padding: 35px; 
+            border-radius: 12px; 
+            display: flex; 
+            align-items: center; 
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05); 
+            transition: 0.3s ease;
+        }
+        .service-item:hover { transform: translateY(-5px); border-left: 6px solid var(--red); }
+        .service-item i { font-size: 2.8rem; color: var(--blue); margin-right: 30px; min-width: 70px; text-align: center; }
+        .service-item h3 { text-transform: uppercase; font-size: 1.4rem; margin-bottom: 5px; color: var(--blue); }
+
+        /* QUIÉNES SOMOS */
+        .about { background: var(--white); padding: 100px 20px; text-align: center; border-top: 1px solid #eee; }
+        .about-content { max-width: 850px; margin: 0 auto; }
+        .about h2 { text-transform: uppercase; font-weight: 900; margin-bottom: 25px; font-size: 2rem; }
+        .about p { font-size: 1.1rem; color: #555; }
+
+        /* CONTACTO (NUEVA SECCIÓN) */
+        .contact-info { background: var(--blue); color: var(--white); padding: 80px 20px; text-align: center; }
+        .contact-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+            gap: 30px; 
+            max-width: 1000px; 
+            margin: 40px auto 0; 
+        }
+        .contact-card i { font-size: 2rem; margin-bottom: 15px; color: var(--red); }
+        .contact-card p { font-weight: 700; text-transform: uppercase; font-size: 0.9rem; }
+        .contact-card a { color: var(--white); text-decoration: none; display: block; margin-top: 5px; opacity: 0.8; }
+        .contact-card a:hover { opacity: 1; text-decoration: underline; }
+
+        /* MAPA */
+        .map-box { width: 100%; height: 450px; background: #eee; }
+
+        /* BOTÓN WHATSAPP FLOTANTE */
+        .wa-float { 
+            position: fixed; 
+            bottom: 30px; 
+            right: 30px; 
+            background: #25d366; 
+            color: white; 
+            padding: 18px 30px; 
+            border-radius: 50px; 
+            display: flex; 
+            align-items: center; 
+            text-decoration: none; 
+            font-weight: 900; 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3); 
+            z-index: 1000; 
+            transition: 0.4s; 
+            text-transform: uppercase;
+        }
+        .wa-float i { font-size: 2rem; margin-right: 12px; }
+        .wa-float:hover { transform: scale(1.05); background: #128c7e; }
+
+        @media (max-width: 768px) { 
+            .hero h1 { font-size: 2.2rem; } 
+            .service-item { flex-direction: column; text-align: center; } 
+            .service-item i { margin: 0 0 20px 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <h1>VETERINARIA VICTORIA</h1>
+        <p>EL CUIDADO DE TU ANIMAL ES NUESTRA PRIORIDAD</p>
+    </header>
+
+    <h2 class="section-title">NUESTROS SERVICIOS</h2>
+    <div class="services-list">
+        <div class="service-item">
+            <i class="fas fa-microchip"></i>
+            <div>
+                <h3>DIAGNÓSTICO Y RESONANCIA</h3>
+                <p>Equipamiento tecnológico de vanguardia para asegurar diagnósticos rápidos y precisos.</p>
+            </div>
+        </div>
+        <div class="service-item">
+            <i class="fas fa-cut"></i>
+            <div>
+                <h3>PELUQUERÍA Y ESTÉTICA</h3>
+                <p>Servicios de higiene integral y estética canina y felina realizados por expertos.</p>
+            </div>
+        </div>
+        <div class="service-item">
+            <i class="fas fa-tooth"></i>
+            <div>
+                <h3>LIMPIEZA DENTAL</h3>
+                <p>Tratamientos preventivos y correctivos para la salud oral óptima de su mascota.</p>
+            </div>
+        </div>
+        <div class="service-item">
+            <i class="fas fa-syringe"></i>
+            <div>
+                <h3>OPERACIONES Y CIRUGÍA</h3>
+                <p>Quirófano especializado y profesionales preparados para todo tipo de intervenciones quirúrgicas.</p>
+            </div>
+        </div>
+    </div>
+
+    <section class="about">
+        <div class="about-content">
+            <h2>QUIÉNES SOMOS</h2>
+            <p>En <strong>Veterinaria Victoria</strong>, somos un equipo comprometido con la excelencia médica y el bienestar animal en Ciudad Victoria. Entendemos que su mascota es parte de la familia, por ello ofrecemos un servicio basado en la ética, la pasión y la tecnología para garantizar que reciban el mejor cuidado posible en cada visita.</p>
+        </div>
+    </section>
+
+    <section class="contact-info">
+        <h2 style="text-transform: uppercase; font-weight: 900;">Comunícate con nosotros</h2>
+        <div class="contact-grid">
+            <div class="contact-card">
+                <i class="fas fa-phone"></i>
+                <p>Teléfono</p>
+                <a href="tel:8341028728">834 102 8728</a>
+            </div>
+            <div class="contact-card">
+                <i class="fab fa-facebook-f"></i>
+                <p>Facebook</p>
+                <a href="https://www.facebook.com/search/top?q=vet%20victoria" target="_blank">Veterinaria Victoria Oficial</a>
+            </div>
+            <div class="contact-card">
+                <i class="fas fa-envelope"></i>
+                <p>Email</p>
+                <a href="mailto:contacto@vetvictoria.com">contacto@vetvictoria.com</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="map-box">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3648.243549655823!2d-99.1412!3d23.7369!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86794696f01487f9%3A0xe212345678901234!2sVET%20Victoria!5e0!3m2!1ses!2smx!4v1700000000000!5m2!1ses!2smx" 
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+    </div>
+
+    <a href="https://wa.me/5218341028728?text=Hola%20Veterinaria%20Victoria,%20deseo%20RESERVAR%20una%20cita%20para%20mi%20mascota" class="wa-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        RESERVAR AHORA
+    </a>
+
+</body>
+</html>
